@@ -19,7 +19,7 @@ android {
         minSdk = 28          // BluetoothHidDevice requires API 28
         targetSdk = 37
         versionCode = 1
-        versionName = "1.5.0"
+        versionName = "1.5.1"
     }
 
     // Release signing key lives in android/keystore/ (gitignored). Back it up:

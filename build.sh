@@ -24,6 +24,8 @@ if [[ "$WHAT" == all || "$WHAT" == deb ]]; then
   rm -f dist/remote-input_*_all.deb
   sed -i -E "s/remote-input_[0-9.]+_all\.deb/remote-input_${VERSION}_all.deb/g" INSTALL.md README.md
   VERSION="$VERSION" ubuntu-server/packaging/build-deb.sh
+  # Stable name for "latest release" download links (README): .../releases/latest/download/remote-input.deb
+  cp "dist/remote-input_${VERSION}_all.deb" dist/remote-input.deb
   cp INSTALL.md dist/
 fi
 
