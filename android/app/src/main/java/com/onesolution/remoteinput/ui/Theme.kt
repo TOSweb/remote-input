@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 the Remote Input contributors
+
 package com.onesolution.remoteinput.ui
 
 import android.os.Build

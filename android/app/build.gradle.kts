@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 the Remote Input contributors
+
 import java.util.Properties
 
 plugins {
@@ -44,7 +47,10 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true   // app version shown in Settings → About
+    }
     testOptions { unitTests.isReturnDefaultValues = true }
 }
 

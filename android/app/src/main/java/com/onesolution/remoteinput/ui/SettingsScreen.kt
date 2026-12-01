@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 the Remote Input contributors
+
 package com.onesolution.remoteinput.ui
 
 import androidx.compose.foundation.clickable
@@ -122,6 +125,14 @@ fun SettingsScreen(vm: RemoteViewModel, onBack: () -> Unit) {
                 SwitchRow("Haptic feedback", s.haptics, "Touchpad and slides") { v -> set { it.copy(haptics = v) } }
                 SwitchRow("Keep screen on during slides", s.keepScreenOn) { v -> set { it.copy(keepScreenOn = v) } }
                 SwitchRow("Volume keys change slides", s.volumeKeysForSlides, "On the Slides tab") { v -> set { it.copy(volumeKeysForSlides = v) } }
+            }
+
+            item { Header("About") }
+            item {
+                ListItem(
+                    headlineContent = { Text("Remote Input ${com.onesolution.remoteinput.BuildConfig.VERSION_NAME}") },
+                    supportingContent = { Text("Free software under the GNU General Public License v3 or later") },
+                )
             }
         }
     }

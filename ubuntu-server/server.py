@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Remote Input companion server for Ubuntu.
 
     server.py serve [--port N] [--no-tls] [--dry-run]      run the server

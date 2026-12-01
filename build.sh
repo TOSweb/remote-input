@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 # Rebuilds both deliverables into dist/:
 #   dist/remote-input_<VERSION>_all.deb   (Ubuntu)
 #   dist/remote-input.apk                 (Android, signed release)

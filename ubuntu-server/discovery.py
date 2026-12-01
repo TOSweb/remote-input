@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """mDNS / DNS-SD advertisement so the phone can find this computer.
 
 Advertises ``_remoteinput._tcp.local.`` on private-network IPv4 addresses only.

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Client for the server's local control socket (used by the desktop app and CLI)."""
 
 from __future__ import annotations

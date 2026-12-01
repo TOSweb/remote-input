@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Virtual mouse and keyboard backed by Linux uinput (via python-evdev).
 
 Two separate uinput devices are created (one keyboard, one mouse) so libinput

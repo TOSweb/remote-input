@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """BlueZ (Ubuntu's Bluetooth service) over D-Bus, for the desktop app.
 
 In Bluetooth mode the phone is a standard Bluetooth keyboard + mouse (HID);

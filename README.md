@@ -12,10 +12,10 @@ ubuntu-server/    Python server, desktop app, systemd unit, installer
 
 ## Install
 
-Download `dist/remote-input_1.5.0_all.deb` and `dist/remote-input.apk`, then follow **[INSTALL.md](INSTALL.md)**. In short:
+Download `dist/remote-input_1.5.1_all.deb` and `dist/remote-input.apk`, then follow **[INSTALL.md](INSTALL.md)**. In short:
 
 ```bash
-sudo apt install ./remote-input_1.5.0_all.deb     # Ubuntu
+sudo apt install ./remote-input_1.5.1_all.deb     # Ubuntu
 adb install -r remote-input.apk                   # or open the APK on the phone
 ```
 
@@ -75,3 +75,24 @@ Keyboard tab: type with the phone keyboard, sticky Ctrl/Alt/Shift/Super (tap twi
 cd ubuntu-server && python -m pytest tests     # protocol, auth, TLS end-to-end, control socket
 cd android && ./gradlew testDebugUnitTest      # gesture engine, HID reports, key tables
 ```
+
+## License
+
+Remote Input is free software: you can redistribute it and/or modify it under the terms of the
+**GNU General Public License, version 3 or (at your option) any later version**
+([GPL-3.0-or-later](LICENSE)). It is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; see the [LICENSE](LICENSE) for details.
+
+Every source file carries an `SPDX-License-Identifier: GPL-3.0-or-later` header.
+
+### Third-party components
+
+| Component | License |
+|---|---|
+| Ubuntu server: python-websockets, python-evdev, python-qrcode | BSD-3-Clause |
+| Ubuntu server: python-zeroconf, PyGObject (GTK 4 / libadwaita bindings) | LGPL-2.1-or-later |
+| Android app: Kotlin, AndroidX / Jetpack Compose, CameraX, OkHttp, ZXing | Apache-2.0 |
+
+All are compatible with GPL-3.0-or-later. (Apache-2.0 is compatible with GPL **v3**, which is why
+this project is licensed v3-or-later rather than v2.)
+

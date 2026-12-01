@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 # Keeps a phone's Bluetooth keyboard/mouse link out of power-saving (sniff).
 #
 # Some phones (seen on Samsung One UI 9) request power-saving after every

@@ -1,0 +1,27 @@
+# Build output and release packages (publish these as GitHub Releases instead)
+dist/
+android/app/build/
+android/.gradle/
+android/build/
+*.apk
+*.deb
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local / secret (never publish the signing key)
+android/keystore/
+android/local.properties
+*.jks
+.env
+
+# Editors
+.idea/
+.vscode/
+*.iml
+
+# Original artwork sources (assets/icon.png is the one used)
+/Keyboard and Mouse Icon.png
+/Wireless Keyboard and Mouse Icon.png

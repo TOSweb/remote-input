@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Remote Input desktop window: see which phones are connected (Wi-Fi and
 Bluetooth), disconnect them, manage paired phones and pair new ones.
 

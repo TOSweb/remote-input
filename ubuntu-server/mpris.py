@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Seek the active media player via MPRIS (the standard Linux media-player D-Bus API).
 
 Works with any player that implements MPRIS seeking: Spotify, VLC, Rhythmbox,

@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 # Builds dist/remote-input_<version>_all.deb from this directory.
 set -euo pipefail
 umask 022
@@ -50,6 +52,7 @@ for px in 48 128 256 512; do
 done
 install -Dm644 "$HERE/../README.md" "$PKG/usr/share/doc/remote-input/README.md"
 install -Dm644 "$HERE/../INSTALL.md" "$PKG/usr/share/doc/remote-input/INSTALL.md"
+install -Dm644 "$HERE/packaging/copyright" "$PKG/usr/share/doc/remote-input/copyright"
 
 cat > "$PKG/DEBIAN/control" <<CTRL
 Package: remote-input

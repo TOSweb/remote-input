@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Tests run without /dev/uinput (LoggingBackend). Run: python -m pytest tests"""
 
 import asyncio

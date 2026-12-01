@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Pairing, device tokens and TLS certificate management.
 
 State lives in ``$XDG_CONFIG_HOME/remote-input`` (default ``~/.config/remote-input``),

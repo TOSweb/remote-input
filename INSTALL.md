@@ -4,7 +4,7 @@ You need two files, both in `dist/`:
 
 | File | Install on |
 |---|---|
-| `remote-input_1.5.0_all.deb` | Ubuntu 22.04 or newer (tested on 26.04) |
+| `remote-input_1.5.1_all.deb` | Ubuntu 22.04 or newer (tested on 26.04) |
 | `remote-input.apk` | Android 9 or newer |
 
 ---
@@ -14,7 +14,7 @@ You need two files, both in `dist/`:
 ### Install
 
 ```bash
-sudo apt install ./remote-input_1.5.0_all.deb
+sudo apt install ./remote-input_1.5.1_all.deb
 ```
 
 Use `apt` rather than `dpkg -i`: apt also installs the dependencies (python3-websockets, python3-evdev, python3-zeroconf, python3-qrcode).

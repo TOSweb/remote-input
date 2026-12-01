@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 the Remote Input contributors
 """Input-event validation for the Remote Input WebSocket protocol.
 
 Every message from the phone is a JSON object with a ``type`` field. Anything
