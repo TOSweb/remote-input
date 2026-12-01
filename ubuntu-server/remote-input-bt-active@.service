@@ -1,0 +1,9 @@
+[Unit]
+Description=Remote Input: keep phone %I Bluetooth keyboard/mouse link out of power-saving
+After=bluetooth.service
+Requires=bluetooth.service
+
+[Service]
+Type=oneshot
+TimeoutStartSec=60
+ExecStart=/usr/lib/remote-input/bt-link-active %I

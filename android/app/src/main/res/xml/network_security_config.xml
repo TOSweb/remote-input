@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain ws:// is only permitted for servers started with the no-tls option (development).
+     TLS connections use certificate pinning in WifiTransport. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

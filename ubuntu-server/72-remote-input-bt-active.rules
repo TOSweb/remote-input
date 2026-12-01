@@ -1,0 +1,5 @@
+# Remote Input: when a Bluetooth HID device appears (bus 0005), let a helper
+# check whether it is a phone and, if so, keep its link out of power-saving.
+# udev itself can't open Bluetooth sockets, so the work runs as a systemd unit.
+ACTION=="add", SUBSYSTEM=="hid", ENV{HID_ID}=="0005:*", ENV{HID_UNIQ}=="?*", \
+  TAG+="systemd", ENV{SYSTEMD_WANTS}+="remote-input-bt-active@$env{HID_UNIQ}.service"

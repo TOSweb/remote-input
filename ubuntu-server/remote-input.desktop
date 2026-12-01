@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Remote Input
+Comment=See and manage phones controlling this computer
+Exec=@VENV@/bin/python @DEST@/desktop_app.py
+Icon=remote-input
+Terminal=false
+Categories=Utility;Settings;
+Keywords=phone;remote;mouse;keyboard;touchpad;
+StartupNotify=true

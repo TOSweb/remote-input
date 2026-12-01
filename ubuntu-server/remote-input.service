@@ -1,0 +1,18 @@
+[Unit]
+Description=Remote Input server (phone as mouse and keyboard)
+Documentation=file://%h/.local/share/remote-input/README.md
+After=graphical-session.target network-online.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/share/remote-input/venv/bin/python %h/.local/share/remote-input/server.py serve
+Restart=on-failure
+RestartSec=3
+# exit 2 = port already in use: a restart won't help; the desktop app shows why
+RestartPreventExitStatus=2
+NoNewPrivileges=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+
+[Install]
+WantedBy=graphical-session.target

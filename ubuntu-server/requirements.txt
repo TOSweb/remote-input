@@ -1,0 +1,4 @@
+websockets>=13.0
+evdev>=1.6
+zeroconf>=0.130
+qrcode>=7.4
